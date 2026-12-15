@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Expected scenario: inputs 5%, 20%, 10%; additional gross profit 22725.86, 4113.44, 364.61 MU; 28/28 validation checks pass.","Previously shared screenshots show matching inputs, benefits and 28/28 checks passed.",PASS,"Scenario_Inputs, Impact_Ranking and Validation screenshots previously shared; save T01_Normal_Input.png"
+T02,Missing or empty input,Blank scenario selector triggers a warning or suppresses projections until a valid selection is made.,Pending test: clear Scenario_Inputs!E10.,PENDING,Capture T02_Missing_Input.png after testing.
+T03,Constraint violation,Cost reduction above 100% is rejected; invalid projections are prevented.,Pending test: enter 120% in Scenario_Inputs!E2 and restore 5% afterward.,PENDING,Capture T03_Constraint_Violation.png after testing.
